@@ -1,16 +1,41 @@
-# React + Vite
+TRANSCILLA
+Lost in Translation?
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Transcilla is a simple and elegant text translation web application built to make communication across languages easier.
 
-Currently, two official plugins are available:
+The app allows users to translate English text into multiple Indian languages including Hindi, Tamil, Telugu, Malayalam, Kannada, Bengali, Marathi, Gujarati, Punjabi, and Urdu.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Built with React and Tailwind CSS, Transcilla combines a clean user interface with API-powered translation to provide quick and accessible language conversion.
 
-## React Compiler
+ Features
+        1. Translate English text into multiple Indian languages
+        2. Instant translation results
+        3. Clean and responsive user interface
+        4. Fast API-powered translations
+        5. Secure API key handling using environment variables
+        6 User-friendly design
+ Tech Stack
+        React.js
+        Vite
+        Tailwind CSS
+        JavaScript
+        Axios
+        RapidAPI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+ Future Improvements
+        Add support for more global languages
+        Add copy-to-clipboard functionality
+        Add language swap option
+        Add translation history
+        Improve accessibility features
+ What I Learned
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+While building Transcilla, I explored:
+
+Building React components and managing state
+Working with APIs and handling responses
+Using Tailwind CSS for styling
+Managing environment variables securely
+Deploying and maintaining a real-world frontend project
+Author:Fathima Fareeha
