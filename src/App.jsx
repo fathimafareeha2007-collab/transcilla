@@ -13,7 +13,7 @@ function App(){
         text:inputText
       },
       {headers:{
-            'x-rapidapi-key': '434ad0edcdmshfb8d96220e7c6b5p138830jsnf4da0c5ce2b0',
+            'x-rapidapi-key': import.meta.env.VITE_RAPIDAPI_KEY,
             'x-rapidapi-host': 'google-translate113.p.rapidapi.com',
             'Content-Type': 'application/json'
 
